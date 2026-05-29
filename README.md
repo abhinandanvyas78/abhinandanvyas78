@@ -68,11 +68,9 @@ My work focuses on transforming raw data into scalable AI systems using modern t
 ---
 
 ## 🚀 Featured Projects
-- 🤖 **Movie Recommendation System** – Personalized recommendations using ML algorithms  
-- 🧠 **AI-Powered CRM Automation** – NLP-driven customer query intelligence  
-- 📊 **Data Analysis & Visualization Suite** – Insights from complex datasets  
-- 🔍 **Computer Vision Classifier** – Image recognition using deep CNNs  
-
+- 🤖 AI Meeting Transcriber An AI-powered system that converts meeting audio into accurate text transcripts and summaries for better productivity.
+- 🗳️ Bharat Votex A secure digital voting platform focused on improving election transparency, accessibility, and efficient vote management.
+- 🧠 Brain Tumor Detection System A Machine Learning / Deep Learning-based system for detecting brain tumors from medical images to support healthcare               diagnostics.  
 ---
 
 ## 🤝 Connect With Me
